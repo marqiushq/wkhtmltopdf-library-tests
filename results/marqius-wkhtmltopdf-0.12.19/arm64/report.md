@@ -1,6 +1,6 @@
 # Library test suites: marqius-wkhtmltopdf 0.12.19, with wkhtmltopdf 0.12.6
 
-Run of 2 December 2026 on GitHub's Ubuntu 24.04 machines (arm64): https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116
+Run of 7 December 2026 on GitHub's Ubuntu 24.04 machines (arm64): https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257
 
 ## The programs
 
@@ -13,23 +13,23 @@ Run of 2 December 2026 on GitHub's Ubuntu 24.04 machines (arm64): https://github
 
 ### python-pdfkit 1.0.0 (Python)
 
-[JazzCore/python-pdfkit at c7c609f](https://github.com/JazzCore/python-pdfkit/tree/c7c609f46512f40e3bd6009bcb17bc1201316753), run as its CI runs it: `nosetests -w tests`. Python 3.9.25, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[JazzCore/python-pdfkit at c7c609f](https://github.com/JazzCore/python-pdfkit/tree/c7c609f46512f40e3bd6009bcb17bc1201316753), run as its CI runs it: `nosetests -w tests`. Python 3.9.25, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
 | wkhtmltopdf 0.12.6 | passed: 47 passed, 0 skipped | 47 | 47 | 0 | 0 | 9 | 2 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 47 passed, 0 skipped | 47 | 47 | 0 | 0 | 9 | 1 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 47 passed, 0 skipped | 47 | 47 | 0 | 0 | 9 | 0 |
 
 Options the library sent: `--bad-option`, `--cookie`, `--footer-line`, `--outline`, `--page-size`, `--quiet`.
 
 ### imgkit V1.2.3 (Python)
 
-[jarrekk/imgkit at 3ee9977](https://github.com/jarrekk/imgkit/tree/3ee9977004a7ad24aaa71890f4591ce646d0b95e), run as its CI runs it: `nosetests --where tests imgkit_test.py`. Python 3.9.25, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[jarrekk/imgkit at 3ee9977](https://github.com/jarrekk/imgkit/tree/3ee9977004a7ad24aaa71890f4591ce646d0b95e), run as its CI runs it: `nosetests --where tests imgkit_test.py`. Python 3.9.25, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 48 passed, 0 skipped | 48 | 48 | 0 | 0 | 9 | 3 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 48 passed, 0 skipped | 48 | 48 | 0 | 0 | 9 | 8 |
+| wkhtmltopdf 0.12.6 | passed: 48 passed, 0 skipped | 48 | 48 | 0 | 0 | 9 | 2 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 48 passed, 0 skipped | 48 | 48 | 0 | 0 | 9 | 9 |
 
 Options the library sent: `--bad-option`, `--format`.
 
@@ -40,7 +40,7 @@ Options the library sent: `--bad-option`, `--format`.
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
 | wkhtmltopdf 0.12.6 | failed: 4 of 18 tests failed | 18 | 14 | 4 | 0 | 14 | 4 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 4 of 18 tests failed | 18 | 14 | 4 | 0 | 14 | 1 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 4 of 18 tests failed | 18 | 14 | 4 | 0 | 14 | 0 |
 
 Options the library sent: `--encoding`, `--footer-html`, `--quiet`, `--title`.
 
@@ -48,19 +48,19 @@ Options the library sent: `--encoding`, `--footer-html`, `--quiet`, `--title`.
 
 | Test | With wkhtmltopdf 0.12.6 | What the test runner says | Why |
 |---|---|---|---|
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfw1tvycyd.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfug8uf8kl.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfifxgt9bi.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfe618yyvo.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfckldpv0q.html', '--quiet', '/tmp/wkhtmltopdfpdjzp222.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfigteef49.html', '--quiet', '/tmp/wkhtmltopdfeyri19jo.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfl3a2x34q.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfd2gqh0b6.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfry21xp05.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdf7p_zeq1m.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdflkvoi8o2.html', '--quiet', '/tmp/wkhtmltopdfs_0vduhs.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser` | – | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfq0ybxqvk.html', '--quiet', '/tmp/wkhtmltopdfm88wp8qe.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
 
 **Failed with marqius-wkhtmltopdf 0.12.19:**
 
 | Test | With wkhtmltopdf 0.12.6 | What the test runner says | Why |
 |---|---|---|---|
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfx3gfctbu.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfzox2h7y7.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4dcvk7fh.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdf_3zkuljc.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfzyww9ld8.html', '--quiet', '/tmp/wkhtmltopdfzrit11r9.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
-| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf6_tk99xb.html', '--quiet', '/tmp/wkhtmltopdfphdgas0r.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf00tuwj9s.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfjh43wgf9.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4qmpvihz.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfwn5x_bp2.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4532s9hq.html', '--quiet', '/tmp/wkhtmltopdflixh0ar7.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
+| `wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser` | fails too | subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdffs_47a6o.html', '--quiet', '/tmp/wkhtmltopdf70e0pzpc.html', '-']' returned non-zero exit status 1. | A footer with missing files: the test footer loads a script and a picture that do not exist, and wkhtmltopdf 0.12.6 stops with an error on that. |
 
 ### Snappy v1.7.3 (PHP)
 
@@ -77,34 +77,34 @@ Options the library sent: `--encoding`, `--footer-html`, `--quiet`, `--title`.
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 6 passed, 0 skipped | 6 | 6 | 0 | 0 | 5 | 1 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 6 passed, 0 skipped | 6 | 6 | 0 | 0 | 5 | 0 |
+| wkhtmltopdf 0.12.6 | passed: 6 passed, 0 skipped | 6 | 6 | 0 | 0 | 5 | 2 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 6 passed, 0 skipped | 6 | 6 | 0 | 0 | 5 | 1 |
 
 Options the library sent: `--lowquality`.
 
 ### phpwkhtmltopdf 2.5.0 (PHP)
 
-[mikehaertl/phpwkhtmltopdf at 17ee713](https://github.com/mikehaertl/phpwkhtmltopdf/tree/17ee71341591415d942774eda2c98d8ba7ea9e90), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.0.30, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[mikehaertl/phpwkhtmltopdf at 17ee713](https://github.com/mikehaertl/phpwkhtmltopdf/tree/17ee71341591415d942774eda2c98d8ba7ea9e90), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.0.30, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
 | wkhtmltopdf 0.12.6 | passed: 34 passed, 0 skipped | 34 | 34 | 0 | 0 | 34 | 12 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 34 passed, 0 skipped | 34 | 34 | 0 | 0 | 34 | 2 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 34 passed, 0 skipped | 34 | 34 | 0 | 0 | 34 | 1 |
 
 Options the library sent: `--allow`, `--cookie`, `--disable-dotted-lines`, `--footer-html`, `--header-center`, `--header-html`, `--margin-top`, `--no-background`, `--no-outline`, `--replace`, `--transparent`, `--width`, `--zoom`.
 
 ### KnpSnappyBundle v1.10.6 (PHP, Symfony)
 
-[KnpLabs/KnpSnappyBundle at 9501e76](https://github.com/KnpLabs/KnpSnappyBundle/tree/9501e76b63158bc6c390065ede40963d5a94b065), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[KnpLabs/KnpSnappyBundle at 9501e76](https://github.com/KnpLabs/KnpSnappyBundle/tree/9501e76b63158bc6c390065ede40963d5a94b065), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 26 passed, 0 skipped | 26 | 26 | 0 | 0 | 0 | 0 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 26 passed, 0 skipped | 26 | 26 | 0 | 0 | 0 | 1 |
+| wkhtmltopdf 0.12.6 | passed: 26 passed, 0 skipped | 26 | 26 | 0 | 0 | 0 | 1 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 26 passed, 0 skipped | 26 | 26 | 0 | 0 | 0 | 0 |
 
 ### CakePdf 5.3.0 (PHP, CakePHP)
 
-[FriendsOfCake/CakePdf at 9c478eb](https://github.com/FriendsOfCake/CakePdf/tree/9c478eba9fa697513b5fd7ec69cdf0a37d81869c), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[FriendsOfCake/CakePdf at 9c478eb](https://github.com/FriendsOfCake/CakePdf/tree/9c478eba9fa697513b5fd7ec69cdf0a37d81869c), run as its CI runs it: `vendor/bin/phpunit`. PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
@@ -113,27 +113,27 @@ Options the library sent: `--allow`, `--cookie`, `--disable-dotted-lines`, `--fo
 
 ### wicked_pdf 2.7.0 (Ruby, Rails)
 
-[mileszs/wicked_pdf at edcd80e](https://github.com/mileszs/wicked_pdf/tree/edcd80e7a96b5fe79476f7984e5ff8f3765f220d), run as its CI runs it: `bundle exec rake setup_and_run_tests, Rails 7.0`. ruby 3.2.11, Bundler version 2.4.19, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[mileszs/wicked_pdf at edcd80e](https://github.com/mileszs/wicked_pdf/tree/edcd80e7a96b5fe79476f7984e5ff8f3765f220d), run as its CI runs it: `bundle exec rake setup_and_run_tests, Rails 7.0`. ruby 3.2.11, Bundler version 2.4.19, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 45 passed, 0 skipped | 45 | 45 | 0 | 0 | 8 | 4 |
+| wkhtmltopdf 0.12.6 | passed: 45 passed, 0 skipped | 45 | 45 | 0 | 0 | 8 | 3 |
 | marqius-wkhtmltopdf 0.12.19 | keeps up: 45 passed, 0 skipped | 45 | 45 | 0 | 0 | 8 | 2 |
 
 ### PDFKit v0.8.7.3 (Ruby)
 
-[pdfkit/pdfkit at 762b366](https://github.com/pdfkit/pdfkit/tree/762b366e9420f8d2b9fc50a372b51094a0247dd4), run as its CI runs it: `bundle exec rake (rspec), Rails 7.0`. ruby 3.1.7p261, Bundler version 2.3.27, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[pdfkit/pdfkit at 762b366](https://github.com/pdfkit/pdfkit/tree/762b366e9420f8d2b9fc50a372b51094a0247dd4), run as its CI runs it: `bundle exec rake (rspec), Rails 7.0`. ruby 3.1.7p261, Bundler version 2.3.27, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 180 passed, 2 skipped | 182 | 180 | 0 | 2 | 70 | 23 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 180 passed, 2 skipped | 182 | 180 | 0 | 2 | 68 | 3 |
+| wkhtmltopdf 0.12.6 | passed: 180 passed, 2 skipped | 182 | 180 | 0 | 2 | 65 | 22 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 180 passed, 2 skipped | 182 | 180 | 0 | 2 | 65 | 3 |
 
 Options the library sent: `--disable-smart-shrinking`, `--encoding`, `--header-center`, `--header-spacing`, `--javascript-delay`, `--margin-bottom`, `--margin-left`, `--margin-right`, `--margin-top`, `--page-size`, `--quiet`.
 
 ### wkhtmltopdf for Node 0.4.0 (JavaScript)
 
-[devongovett/node-wkhtmltopdf at 51745d8](https://github.com/devongovett/node-wkhtmltopdf/tree/51745d803a65134dd87c30fd3276ca48630e467d), run as its CI runs it: `npm test (jasmine)`. Node.js v22.23.5, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1). Runtime: it has no CI of its own: Node 22, a long-term-support release.
+[devongovett/node-wkhtmltopdf at 51745d8](https://github.com/devongovett/node-wkhtmltopdf/tree/51745d803a65134dd87c30fd3276ca48630e467d), run as its CI runs it: `npm test (jasmine)`. Node.js v22.23.5, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1). Runtime: it has no CI of its own: Node 22, a long-term-support release.
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
@@ -144,12 +144,12 @@ Options the library sent: `--quiet`.
 
 ### go-wkhtmltopdf v1.9.3 (Go)
 
-[SebastiaanKlippert/go-wkhtmltopdf at efe6a20](https://github.com/SebastiaanKlippert/go-wkhtmltopdf/tree/efe6a2047eb2c6bb25cced3b07f8ea4ebef516ba), run as its CI runs it: `go test -v`. go version go1.27.4 linux/arm64, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1). Runtime: its CI takes the newest stable Go, which is 1.27.
+[SebastiaanKlippert/go-wkhtmltopdf at efe6a20](https://github.com/SebastiaanKlippert/go-wkhtmltopdf/tree/efe6a2047eb2c6bb25cced3b07f8ea4ebef516ba), run as its CI runs it: `go test -v`. go version go1.27.4 linux/arm64, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1). Runtime: its CI takes the newest stable Go, which is 1.27.
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | failed: 2 of 35 tests failed | 35 | 32 | 2 | 1 | 16 | 17 |
-| marqius-wkhtmltopdf 0.12.19 | behind: 2 of 34 tests failed | 34 | 31 | 2 | 1 | 16 | 20 |
+| wkhtmltopdf 0.12.6 | failed: 2 of 35 tests failed | 35 | 32 | 2 | 1 | 16 | 15 |
+| marqius-wkhtmltopdf 0.12.19 | behind: 2 of 34 tests failed | 34 | 31 | 2 | 1 | 16 | 18 |
 
 Options the library sent: `--allow`, `--custom-header`, `--disable-dotted-lines`, `--disable-smart-shrinking`, `--dpi`, `--enable-local-file-access`, `--footer-font-size`, `--footer-html`, `--footer-right`, `--footer-spacing`, `--grayscale`, `--header-spacing`, `--margin-bottom`, `--margin-left`, `--margin-right`, `--margin-top`, `--orientation`, `--page-height`, `--page-size`, `--page-width`, `--version`, `--viewport-size`, `--window-status`, `--xsl-style-sheet`, `--zoom`.
 
@@ -169,12 +169,12 @@ Options the library sent: `--allow`, `--custom-header`, `--disable-dotted-lines`
 
 ### java-wkhtmltopdf-wrapper 1.3.1-RELEASE (Java)
 
-[jhonnymertz/java-wkhtmltopdf-wrapper at 13c44f0](https://github.com/jhonnymertz/java-wkhtmltopdf-wrapper/tree/13c44f0743ef1e8b17b7e1716eb4cfd482e79f12), run as its CI runs it: `mvn --batch-mode --update-snapshots verify`. openjdk version "1.8.0_514", Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1), on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[jhonnymertz/java-wkhtmltopdf-wrapper at 13c44f0](https://github.com/jhonnymertz/java-wkhtmltopdf-wrapper/tree/13c44f0743ef1e8b17b7e1716eb4cfd482e79f12), run as its CI runs it: `mvn --batch-mode --update-snapshots verify`. openjdk version "1.8.0_514", Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1), on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | passed: 30 passed, 0 skipped | 30 | 30 | 0 | 0 | 13 | 25 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 30 passed, 0 skipped | 30 | 30 | 0 | 0 | 13 | 16 |
+| wkhtmltopdf 0.12.6 | passed: 30 passed, 0 skipped | 30 | 30 | 0 | 0 | 13 | 22 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 30 passed, 0 skipped | 30 | 30 | 0 | 0 | 13 | 17 |
 
 Options the library sent: `--exclude-from-outline`, `--footer-center`, `--header-center`, `--javascript-delay`, `--toc-header-text`, `--window-status`.
 
@@ -207,12 +207,12 @@ Options the library sent: `--margin-right`, `--orientation`, `--page-size`.
 
 ### Rotativa.AspNetCore v1.5.0 (.NET)
 
-[webgio/Rotativa.AspNetCore at 84c470e](https://github.com/webgio/Rotativa.AspNetCore/tree/84c470e82f2fec13e1d4755c86fee90a9606c3ac), run as its CI runs it: `build-demo.sh, then run-tests.sh (the demo app, then dotnet test against it)`. .NET SDK 11.0.100, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261122.193.1).
+[webgio/Rotativa.AspNetCore at 84c470e](https://github.com/webgio/Rotativa.AspNetCore/tree/84c470e82f2fec13e1d4755c86fee90a9606c3ac), run as its CI runs it: `build-demo.sh, then run-tests.sh (the demo app, then dotnet test against it)`. .NET SDK 11.0.100, on Ubuntu 24.04.5 LTS aarch64 (GitHub runner image ubuntu24-arm64 20261129.199.1).
 
 | Program | Result | Tests | Passed | Failed | Skipped | Program runs | Seconds |
 |---|---|--:|--:|--:|--:|--:|--:|
-| wkhtmltopdf 0.12.6 | failed: 5 of 10 tests failed | 10 | 5 | 5 | 0 | 0 | 10 |
-| marqius-wkhtmltopdf 0.12.19 | keeps up: 5 of 10 tests failed | 10 | 5 | 5 | 0 | 0 | 5 |
+| wkhtmltopdf 0.12.6 | failed: 5 of 10 tests failed | 10 | 5 | 5 | 0 | 0 | 8 |
+| marqius-wkhtmltopdf 0.12.19 | keeps up: 5 of 10 tests failed | 10 | 5 | 5 | 0 | 0 | 15 |
 
 **Failed with wkhtmltopdf 0.12.6:**
 

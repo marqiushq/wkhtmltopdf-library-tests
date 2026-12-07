@@ -1,6 +1,6 @@
 {
- "date": "2 December 2026",
- "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+ "date": "7 December 2026",
+ "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
  "arch": "arm64",
  "versions": {
   "marqius": "0.12.19",
@@ -285,7 +285,7 @@
    "arch": "arm64",
    "release": "5.3.0",
    "commit": "9c478eba9fa697513b5fd7ec69cdf0a37d81869c",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "CakePdf 5.3.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -455,7 +455,7 @@
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -467,7 +467,7 @@
    "arch": "arm64",
    "release": "5.3.0",
    "commit": "9c478eba9fa697513b5fd7ec69cdf0a37d81869c",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "CakePdf 5.3.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -637,7 +637,7 @@
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -649,7 +649,7 @@
    "arch": "arm64",
    "release": "v3.4.0",
    "commit": "8a73477c7f2051bcc463fc8e7a2fdd7fec6d17fc",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "django-wkhtmltopdf v3.4.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -718,19 +718,19 @@
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfx3gfctbu.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfzox2h7y7.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf00tuwj9s.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfjh43wgf9.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4dcvk7fh.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdf_3zkuljc.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4qmpvihz.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfwn5x_bp2.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfzyww9ld8.html', '--quiet', '/tmp/wkhtmltopdfzrit11r9.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf4532s9hq.html', '--quiet', '/tmp/wkhtmltopdflixh0ar7.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdf6_tk99xb.html', '--quiet', '/tmp/wkhtmltopdfphdgas0r.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdffs_47a6o.html', '--quiet', '/tmp/wkhtmltopdf70e0pzpc.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_unicode": [
      "pass",
@@ -749,7 +749,7 @@
    },
    "runner_says": 18,
    "runner_status": 1,
-   "seconds": 1,
+   "seconds": 0,
    "calls": 14,
    "conversions": 14,
    "options": [
@@ -760,7 +760,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Python 3.9.25"
    },
    "state": "failed",
@@ -772,7 +772,7 @@
    "arch": "arm64",
    "release": "v3.4.0",
    "commit": "8a73477c7f2051bcc463fc8e7a2fdd7fec6d17fc",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "django-wkhtmltopdf v3.4.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -841,19 +841,19 @@
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfw1tvycyd.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfug8uf8kl.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfl3a2x34q.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfd2gqh0b6.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_response_to_browser": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfifxgt9bi.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdfe618yyvo.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfry21xp05.html', '--quiet', '--title', 'Test PDF', '/tmp/wkhtmltopdf7p_zeq1m.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfckldpv0q.html', '--quiet', '/tmp/wkhtmltopdfpdjzp222.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdflkvoi8o2.html', '--quiet', '/tmp/wkhtmltopdfs_0vduhs.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_to_browser": [
      "fail",
-     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfigteef49.html', '--quiet', '/tmp/wkhtmltopdfeyri19jo.html', '-']' returned non-zero exit status 1."
+     "subprocess.CalledProcessError: Command '['/usr/local/bin/wkhtmltopdf', '--encoding', 'utf8', '--footer-html', '/tmp/wkhtmltopdfq0ybxqvk.html', '--quiet', '/tmp/wkhtmltopdfm88wp8qe.html', '-']' returned non-zero exit status 1."
     ],
     "wkhtmltopdf.tests.tests.TestViews::test_pdf_template_view_unicode": [
      "pass",
@@ -895,7 +895,7 @@
    "arch": "arm64",
    "release": "v1.9.3",
    "commit": "efe6a2047eb2c6bb25cced3b07f8ea4ebef516ba",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "go-wkhtmltopdf v1.9.3 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -1059,7 +1059,7 @@
    },
    "runner_says": null,
    "runner_status": 1,
-   "seconds": 20,
+   "seconds": 18,
    "calls": 16,
    "conversions": 16,
    "options": [
@@ -1103,7 +1103,7 @@
    "arch": "arm64",
    "release": "v1.9.3",
    "commit": "efe6a2047eb2c6bb25cced3b07f8ea4ebef516ba",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "go-wkhtmltopdf v1.9.3 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -1271,7 +1271,7 @@
    },
    "runner_says": null,
    "runner_status": 1,
-   "seconds": 17,
+   "seconds": 15,
    "calls": 16,
    "conversions": 16,
    "options": [
@@ -1303,7 +1303,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "go version go1.27.4 linux/arm64"
    },
    "state": "failed",
@@ -1315,7 +1315,7 @@
    "arch": "arm64",
    "release": "V1.2.3",
    "commit": "3ee9977004a7ad24aaa71890f4591ce646d0b95e",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "imgkit V1.2.3 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -1535,7 +1535,7 @@
    },
    "runner_says": 48,
    "runner_status": 0,
-   "seconds": 8,
+   "seconds": 9,
    "calls": 9,
    "conversions": 9,
    "options": [
@@ -1556,7 +1556,7 @@
    "arch": "arm64",
    "release": "V1.2.3",
    "commit": "3ee9977004a7ad24aaa71890f4591ce646d0b95e",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "imgkit V1.2.3 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -1776,7 +1776,7 @@
    },
    "runner_says": 48,
    "runner_status": 0,
-   "seconds": 3,
+   "seconds": 2,
    "calls": 9,
    "conversions": 9,
    "options": [
@@ -1785,7 +1785,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Python 3.9.25"
    },
    "state": "passed",
@@ -1797,7 +1797,7 @@
    "arch": "arm64",
    "release": "1.3.1-RELEASE",
    "commit": "13c44f0743ef1e8b17b7e1716eb4cfd482e79f12",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "java-wkhtmltopdf-wrapper 1.3.1-RELEASE · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -1945,7 +1945,7 @@
    },
    "runner_says": 30,
    "runner_status": 0,
-   "seconds": 16,
+   "seconds": 17,
    "calls": 13,
    "conversions": 13,
    "options": [
@@ -1958,7 +1958,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "openjdk version \"1.8.0_514\", Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)"
    },
    "state": "passed",
@@ -1970,7 +1970,7 @@
    "arch": "arm64",
    "release": "1.3.1-RELEASE",
    "commit": "13c44f0743ef1e8b17b7e1716eb4cfd482e79f12",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "java-wkhtmltopdf-wrapper 1.3.1-RELEASE · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -2118,9 +2118,9 @@
    },
    "runner_says": 30,
    "runner_status": 0,
-   "seconds": 25,
+   "seconds": 22,
    "calls": 13,
-   "conversions": 12,
+   "conversions": 13,
    "options": [
     "--exclude-from-outline",
     "--footer-center",
@@ -2131,7 +2131,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "openjdk version \"1.8.0_514\", Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)"
    },
    "state": "passed",
@@ -2143,7 +2143,7 @@
    "arch": "arm64",
    "release": "v1.10.6",
    "commit": "9501e76b63158bc6c390065ede40963d5a94b065",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "KnpSnappyBundle v1.10.6 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -2275,13 +2275,13 @@
    },
    "runner_says": 26,
    "runner_status": 0,
-   "seconds": 1,
+   "seconds": 0,
    "calls": 0,
    "conversions": 0,
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -2293,7 +2293,7 @@
    "arch": "arm64",
    "release": "v1.10.6",
    "commit": "9501e76b63158bc6c390065ede40963d5a94b065",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "KnpSnappyBundle v1.10.6 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -2425,13 +2425,13 @@
    },
    "runner_says": 26,
    "runner_status": 0,
-   "seconds": 0,
+   "seconds": 1,
    "calls": 0,
    "conversions": 0,
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -2443,7 +2443,7 @@
    "arch": "arm64",
    "release": "v1.0.5",
    "commit": "d702a7b712b63027d5bf5ad321afd84996305a2b",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "laravel-snappy v1.0.5 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -2453,78 +2453,6 @@
     "program_sha256": "8367b2036936d80a7f284db27339e7ec020eb4a14f0d14c98ae436f529ac28a9",
     "says_pdf": "wkhtmltopdf 0.12.6 (with patched qt) (compatible; marqius-wkhtmltopdf 0.12.19)",
     "says_image": "wkhtmltoimage 0.12.6 (with patched qt) (compatible; marqius-wkhtmltopdf 0.12.19)"
-   },
-   "steps": {
-    "apt": "success",
-    "fetch": "success",
-    "deps": "success",
-    "install": "success",
-    "test": "success"
-   },
-   "tests": {
-    "Barryvdh.Snappy.Tests.PdfTest::testAlias": [
-     "pass",
-     ""
-    ],
-    "Barryvdh.Snappy.Tests.PdfTest::testFacade": [
-     "pass",
-     ""
-    ],
-    "Barryvdh.Snappy.Tests.PdfTest::testDownload": [
-     "pass",
-     ""
-    ],
-    "Barryvdh.Snappy.Tests.PdfTest::testStream": [
-     "pass",
-     ""
-    ],
-    "Barryvdh.Snappy.Tests.PdfTest::testInline": [
-     "pass",
-     ""
-    ],
-    "Barryvdh.Snappy.Tests.PdfTest::testView": [
-     "pass",
-     ""
-    ]
-   },
-   "counts": {
-    "tests": 6,
-    "passed": 6,
-    "failed": 0,
-    "skipped": 0
-   },
-   "runner_says": 6,
-   "runner_status": 0,
-   "seconds": 0,
-   "calls": 5,
-   "conversions": 5,
-   "options": [
-    "--lowquality"
-   ],
-   "ran_on": {
-    "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
-    "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
-   },
-   "state": "passed",
-   "why": "6 passed, 0 skipped"
-  },
-  {
-   "library": "laravel-snappy",
-   "program": "wkhtmltopdf",
-   "arch": "arm64",
-   "release": "v1.0.5",
-   "commit": "d702a7b712b63027d5bf5ad321afd84996305a2b",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
-   "job": "laravel-snappy v1.0.5 · wkhtmltopdf 0.12.6 · arm64",
-   "installed": {
-    "program": "wkhtmltopdf",
-    "version": "0.12.6.1-3",
-    "arch": "arm64",
-    "file": "wkhtmltox_0.12.6.1-3.jammy_arm64.deb",
-    "program_sha256": "af8bff42118bf9fd18d64f8c07827a3267d2aabed28689f3fc9d72bcedc0f22c",
-    "says_pdf": "wkhtmltopdf 0.12.6.1 (with patched qt)",
-    "says_image": "wkhtmltoimage 0.12.6.1 (with patched qt)"
    },
    "steps": {
     "apt": "success",
@@ -2582,12 +2510,84 @@
    "why": "6 passed, 0 skipped"
   },
   {
+   "library": "laravel-snappy",
+   "program": "wkhtmltopdf",
+   "arch": "arm64",
+   "release": "v1.0.5",
+   "commit": "d702a7b712b63027d5bf5ad321afd84996305a2b",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
+   "job": "laravel-snappy v1.0.5 · wkhtmltopdf 0.12.6 · arm64",
+   "installed": {
+    "program": "wkhtmltopdf",
+    "version": "0.12.6.1-3",
+    "arch": "arm64",
+    "file": "wkhtmltox_0.12.6.1-3.jammy_arm64.deb",
+    "program_sha256": "af8bff42118bf9fd18d64f8c07827a3267d2aabed28689f3fc9d72bcedc0f22c",
+    "says_pdf": "wkhtmltopdf 0.12.6.1 (with patched qt)",
+    "says_image": "wkhtmltoimage 0.12.6.1 (with patched qt)"
+   },
+   "steps": {
+    "apt": "success",
+    "fetch": "success",
+    "deps": "success",
+    "install": "success",
+    "test": "success"
+   },
+   "tests": {
+    "Barryvdh.Snappy.Tests.PdfTest::testAlias": [
+     "pass",
+     ""
+    ],
+    "Barryvdh.Snappy.Tests.PdfTest::testFacade": [
+     "pass",
+     ""
+    ],
+    "Barryvdh.Snappy.Tests.PdfTest::testDownload": [
+     "pass",
+     ""
+    ],
+    "Barryvdh.Snappy.Tests.PdfTest::testStream": [
+     "pass",
+     ""
+    ],
+    "Barryvdh.Snappy.Tests.PdfTest::testInline": [
+     "pass",
+     ""
+    ],
+    "Barryvdh.Snappy.Tests.PdfTest::testView": [
+     "pass",
+     ""
+    ]
+   },
+   "counts": {
+    "tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+   },
+   "runner_says": 6,
+   "runner_status": 0,
+   "seconds": 2,
+   "calls": 5,
+   "conversions": 5,
+   "options": [
+    "--lowquality"
+   ],
+   "ran_on": {
+    "system": "Ubuntu 24.04.5 LTS aarch64",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
+    "runtime": "PHP 8.4.28, Composer version 2.11.3 2026-11-24 10:14:18"
+   },
+   "state": "passed",
+   "why": "6 passed, 0 skipped"
+  },
+  {
    "library": "node",
    "program": "marqius",
    "arch": "arm64",
    "release": "0.4.0",
    "commit": "51745d803a65134dd87c30fd3276ca48630e467d",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "wkhtmltopdf for Node 0.4.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -2655,7 +2655,7 @@
    "arch": "arm64",
    "release": "0.4.0",
    "commit": "51745d803a65134dd87c30fd3276ca48630e467d",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "wkhtmltopdf for Node 0.4.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -2711,7 +2711,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Node.js v22.23.5"
    },
    "state": "passed",
@@ -2723,7 +2723,7 @@
    "arch": "arm64",
    "release": "v0.6.2",
    "commit": "9c4fa3b40f5c4d79f065a3a73bf33a5e7a5ad17f",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "pdf_generator v0.6.2 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -2742,23 +2742,19 @@
     "test": "failure"
    },
    "tests": {
-    "test chrome-headless from file": [
+    "test chrome's no-sandbox option doesn't crash": [
      "fail",
-     "** (MatchError) no match of right hand side value: {:error, {:generator_failed, \"Error: Couldn't detect chrome version installed! use --chrome-binary to pass c … tests/wkhtmltopdf-library-tests/work/lib/priv/node_modules/chrome-headless-render-pdf/dist/index.js:689:39)\\n    at tryCatch (/home/runner/work/wkhtmltopdf-li"
+     "** (FunctionClauseError) no function clause matching in IO.chardata_to_string/1"
     ],
     "test chrome-headless from URL (assuming google.com is up and running)": [
      "fail",
      "** (ExUnit.AssertionError) Assertion with == failed code:  assert status == :ok left:  :error right: :ok"
     ],
-    "test chrome's no-sandbox option doesn't crash": [
+    "test chrome-headless from file": [
      "fail",
-     "** (FunctionClauseError) no function clause matching in IO.chardata_to_string/1"
+     "** (MatchError) no match of right hand side value: {:error, {:generator_failed, \"Error: Couldn't detect chrome version installed! use --chrome-binary to pass c … tests/wkhtmltopdf-library-tests/work/lib/priv/node_modules/chrome-headless-render-pdf/dist/index.js:689:39)\\n    at tryCatch (/home/runner/work/wkhtmltopdf-li"
     ],
-    "test delete_temporary works": [
-     "pass",
-     ""
-    ],
-    "test generate! with filename option returns custom filename": [
+    "test command prefix with args with noop env": [
      "pass",
      ""
     ],
@@ -2770,11 +2766,19 @@
      "pass",
      ""
     ],
+    "test command prefix with noop env": [
+     "pass",
+     ""
+    ],
     "test generate_binary! reads file": [
      "pass",
      ""
     ],
-    "test shell_params are accepted": [
+    "test generate! with filename option returns custom filename": [
+     "pass",
+     ""
+    ],
+    "test delete_temporary works": [
      "pass",
      ""
     ],
@@ -2786,11 +2790,7 @@
      "pass",
      ""
     ],
-    "test command prefix with args with noop env": [
-     "pass",
-     ""
-    ],
-    "test command prefix with noop env": [
+    "test shell_params are accepted": [
      "pass",
      ""
     ],
@@ -2821,7 +2821,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Elixir 1.16.3 (compiled with Erlang/OTP 26), OTP 26"
    },
    "state": "failed",
@@ -2833,7 +2833,7 @@
    "arch": "arm64",
    "release": "v0.6.2",
    "commit": "9c4fa3b40f5c4d79f065a3a73bf33a5e7a5ad17f",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "pdf_generator v0.6.2 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -2852,10 +2852,6 @@
     "test": "failure"
    },
    "tests": {
-    "test chrome-headless from URL (assuming google.com is up and running)": [
-     "fail",
-     "** (ExUnit.AssertionError) Assertion with == failed code:  assert status == :ok left:  :error right: :ok"
-    ],
     "test chrome-headless from file": [
      "fail",
      "** (MatchError) no match of right hand side value: {:error, {:generator_failed, \"Error: Couldn't detect chrome version installed! use --chrome-binary to pass c … tests/wkhtmltopdf-library-tests/work/lib/priv/node_modules/chrome-headless-render-pdf/dist/index.js:689:39)\\n    at tryCatch (/home/runner/work/wkhtmltopdf-li"
@@ -2864,11 +2860,15 @@
      "fail",
      "** (FunctionClauseError) no function clause matching in IO.chardata_to_string/1"
     ],
-    "test generate_binary! reads file": [
+    "test chrome-headless from URL (assuming google.com is up and running)": [
+     "fail",
+     "** (ExUnit.AssertionError) Assertion with == failed code:  assert status == :ok left:  :error right: :ok"
+    ],
+    "test command prefix with noop env": [
      "pass",
      ""
     ],
-    "test basic PDF generation": [
+    "test delete_temporary works": [
      "pass",
      ""
     ],
@@ -2876,7 +2876,7 @@
      "pass",
      ""
     ],
-    "test agent startup": [
+    "test generate_binary! reads file": [
      "pass",
      ""
     ],
@@ -2888,7 +2888,7 @@
      "pass",
      ""
     ],
-    "test shell_params are accepted": [
+    "test basic PDF generation": [
      "pass",
      ""
     ],
@@ -2896,11 +2896,11 @@
      "pass",
      ""
     ],
-    "test delete_temporary works": [
+    "test shell_params are accepted": [
      "pass",
      ""
     ],
-    "test command prefix with noop env": [
+    "test agent startup": [
      "pass",
      ""
     ],
@@ -2943,7 +2943,7 @@
    "arch": "arm64",
    "release": "v0.8.7.3",
    "commit": "762b366e9420f8d2b9fc50a372b51094a0247dd4",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "PDFKit v0.8.7.3 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -3700,8 +3700,8 @@
    "runner_says": 182,
    "runner_status": 0,
    "seconds": 3,
-   "calls": 68,
-   "conversions": 68,
+   "calls": 65,
+   "conversions": 65,
    "options": [
     "--disable-smart-shrinking",
     "--encoding",
@@ -3717,7 +3717,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "ruby 3.1.7p261, Bundler version 2.3.27"
    },
    "state": "passed",
@@ -3729,7 +3729,7 @@
    "arch": "arm64",
    "release": "v0.8.7.3",
    "commit": "762b366e9420f8d2b9fc50a372b51094a0247dd4",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "PDFKit v0.8.7.3 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -4485,9 +4485,9 @@
    },
    "runner_says": 182,
    "runner_status": 0,
-   "seconds": 23,
-   "calls": 70,
-   "conversions": 70,
+   "seconds": 22,
+   "calls": 65,
+   "conversions": 65,
    "options": [
     "--disable-smart-shrinking",
     "--encoding",
@@ -4503,7 +4503,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "ruby 3.1.7p261, Bundler version 2.3.27"
    },
    "state": "passed",
@@ -4515,7 +4515,7 @@
    "arch": "arm64",
    "release": "2.5.0",
    "commit": "17ee71341591415d942774eda2c98d8ba7ea9e90",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "phpwkhtmltopdf 2.5.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -4679,7 +4679,7 @@
    },
    "runner_says": 34,
    "runner_status": 0,
-   "seconds": 2,
+   "seconds": 1,
    "calls": 34,
    "conversions": 34,
    "options": [
@@ -4699,7 +4699,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.0.30, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -4711,7 +4711,7 @@
    "arch": "arm64",
    "release": "2.5.0",
    "commit": "17ee71341591415d942774eda2c98d8ba7ea9e90",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "phpwkhtmltopdf 2.5.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -4895,7 +4895,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "PHP 8.0.30, Composer version 2.11.3 2026-11-24 10:14:18"
    },
    "state": "passed",
@@ -4907,7 +4907,7 @@
    "arch": "arm64",
    "release": "1.0.0",
    "commit": "c7c609f46512f40e3bd6009bcb17bc1201316753",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "python-pdfkit 1.0.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -5123,7 +5123,7 @@
    },
    "runner_says": 47,
    "runner_status": 0,
-   "seconds": 1,
+   "seconds": 0,
    "calls": 9,
    "conversions": 9,
    "options": [
@@ -5136,7 +5136,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Python 3.9.25"
    },
    "state": "passed",
@@ -5148,7 +5148,7 @@
    "arch": "arm64",
    "release": "1.0.0",
    "commit": "c7c609f46512f40e3bd6009bcb17bc1201316753",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "python-pdfkit 1.0.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -5377,7 +5377,7 @@
    ],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "Python 3.9.25"
    },
    "state": "passed",
@@ -5389,7 +5389,7 @@
    "arch": "arm64",
    "release": "v1.5.0",
    "commit": "84c470e82f2fec13e1d4755c86fee90a9606c3ac",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "Rotativa.AspNetCore v1.5.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -5408,21 +5408,33 @@
     "test": "failure"
    },
    "tests": {
-    "zoom option flag is outputted in wkhtml format.": [
+    "dictionary options should be repeated for each key": [
      "pass",
      ""
-    ],
-    "can get the PDF from the contact link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
-     "fail",
-     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
     "can get the png from the contact image link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
      "fail",
      "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
+    "zoom option flag is outputted in wkhtml format.": [
+     "pass",
+     ""
+    ],
     "should not pass options by default.": [
      "pass",
      ""
+    ],
+    "multiple option flags should be combined to one option string.": [
+     "pass",
+     ""
+    ],
+    "can get a PDF with special characters(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+     "fail",
+     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
+    ],
+    "should return the demo home page(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+     "fail",
+     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
     "can get the jpg from the privacy image link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
      "fail",
@@ -5432,21 +5444,9 @@
      "pass",
      ""
     ],
-    "can get a PDF with special characters(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+    "can get the PDF from the contact link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
      "fail",
      "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
-    ],
-    "dictionary options should be repeated for each key": [
-     "pass",
-     ""
-    ],
-    "should return the demo home page(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
-     "fail",
-     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
-    ],
-    "multiple option flags should be combined to one option string.": [
-     "pass",
-     ""
     ]
    },
    "counts": {
@@ -5457,13 +5457,13 @@
    },
    "runner_says": 10,
    "runner_status": 1,
-   "seconds": 5,
+   "seconds": 15,
    "calls": 0,
    "conversions": 0,
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": ".NET SDK 11.0.100"
    },
    "state": "failed",
@@ -5475,7 +5475,7 @@
    "arch": "arm64",
    "release": "v1.5.0",
    "commit": "84c470e82f2fec13e1d4755c86fee90a9606c3ac",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "Rotativa.AspNetCore v1.5.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -5494,23 +5494,23 @@
     "test": "failure"
    },
    "tests": {
-    "multiple option flags should be combined to one option string.": [
-     "pass",
-     ""
-    ],
-    "dictionary options should be repeated for each key": [
-     "pass",
-     ""
+    "can get the png from the contact image link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+     "fail",
+     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
     "zoom option flag is outputted in wkhtml format.": [
      "pass",
      ""
     ],
-    "boolean option flag are outputted in wkhtml format.": [
+    "can get the PDF from the contact link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+     "fail",
+     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
+    ],
+    "should not pass options by default.": [
      "pass",
      ""
     ],
-    "can get the png from the contact image link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
+    "should return the demo home page(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
      "fail",
      "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
@@ -5518,19 +5518,19 @@
      "fail",
      "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
-    "should return the demo home page(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
-     "fail",
-     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
-    ],
-    "can get the PDF from the contact link(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
-     "fail",
-     "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
+    "boolean option flag are outputted in wkhtml format.": [
+     "pass",
+     ""
     ],
     "can get a PDF with special characters(url: \"http://localhost:5000\", site: \"Asp.net 10\")": [
      "fail",
      "OpenQA.Selenium.WebDriverException : Selenium Manager process exited abnormally with 65 code: /home/runner/work/wkhtmltopdf-library-tests/wkhtmltopdf-library-t … ebug/net10.0/runtimes/linux-arm64/native/selenium-manager  --browser \"chrome\" --browser-path \"/usr/bin/google-chrome\" --language-binding csharp --output mixed"
     ],
-    "should not pass options by default.": [
+    "multiple option flags should be combined to one option string.": [
+     "pass",
+     ""
+    ],
+    "dictionary options should be repeated for each key": [
      "pass",
      ""
     ]
@@ -5543,13 +5543,13 @@
    },
    "runner_says": 10,
    "runner_status": 1,
-   "seconds": 10,
+   "seconds": 8,
    "calls": 0,
    "conversions": 0,
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": ".NET SDK 11.0.100"
    },
    "state": "failed",
@@ -5561,7 +5561,7 @@
    "arch": "arm64",
    "release": "v1.7.3",
    "commit": "f749a7d2e0f1260f4a0f96925323e34ede898f1f",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "Snappy v1.7.3 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -5803,7 +5803,7 @@
    "arch": "arm64",
    "release": "v1.7.3",
    "commit": "f749a7d2e0f1260f4a0f96925323e34ede898f1f",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "Snappy v1.7.3 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -6045,7 +6045,7 @@
    "arch": "arm64",
    "release": "2.7.0",
    "commit": "edcd80e7a96b5fe79476f7984e5ff8f3765f220d",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "wicked_pdf 2.7.0 · marqius-wkhtmltopdf 0.12.19 · arm64",
    "installed": {
     "program": "marqius",
@@ -6064,6 +6064,110 @@
     "test": "success"
    },
    "tests": {
+    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_without_bundler": [
+     "pass",
+     ""
+    ],
+    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_with_bundler": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_margins_options": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_--_options_should_not_be_given_after_object": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_use_double_dash_options_for_version_with_dashes": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_header_and_footer_options": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_toc_options": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_outline_options": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_not_use_double_dash_options_for_version_without_dashes": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_no_images_option": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_other_options": [
+     "pass",
+     ""
+    ],
+    "WickedPdfOptionParserTest#test_should_parse_cover": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path_when_asset_does_not_exist": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_relative_urls": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_javascript_include_tag_should_inline_the_javascripts_passed_in": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_no_protocol_set": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_WickedPdfHelper::Assets::ASSET_URL_REGEX_should_match_various_URL_data_type_formats": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server_using_HTTPS": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_stylesheet_link_tag_should_inline_the_stylesheets_passed_in": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_prepend_protocol_should_properly_set_the_protocol_when_the_asset_is_precompiled": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url_without_protocol": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_base64_returns_a_base64_encoded_asset": [
+     "pass",
+     ""
+    ],
     "WickedPdfBinaryTest#test_should_extract_new_wkhtmltopdf_version": [
      "pass",
      ""
@@ -6072,127 +6176,19 @@
      "pass",
      ""
     ],
-    "WickedPdfBinaryTest#test_should_extract_wkhtmltopdf_version_with_nondigit_symbols": [
-     "pass",
-     ""
-    ],
     "WickedPdfBinaryTest#test_should_fallback_to_default_version_on_parse_error": [
      "pass",
      ""
     ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_existing_HTML_file_without_converting_it_to_string": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_document_with_long_lines": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_document": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_no_path_to_wkhtmltopdf": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_pdf_generation_fails": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_path_is_wrong": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_is_not_executable": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_output_progress_when_creating_pdfs_on_compatible_hosts": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_call_after_action_instead_of_after_filter_when_able": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_not_interfere_with_already_prepended_patches": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_prerender_header_and_footer_:template_options": [
-     "pass",
-     ""
-    ],
-    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_with_bundler": [
-     "pass",
-     ""
-    ],
-    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_without_bundler": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_no_protocol_set": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path_when_asset_does_not_exist": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_base64_returns_a_base64_encoded_asset": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_prepend_protocol_should_properly_set_the_protocol_when_the_asset_is_precompiled": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_relative_urls": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url_without_protocol": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_javascript_include_tag_should_inline_the_javascripts_passed_in": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server_using_HTTPS": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_WickedPdfHelper::Assets::ASSET_URL_REGEX_should_match_various_URL_data_type_formats": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_stylesheet_link_tag_should_inline_the_stylesheets_passed_in": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+    "WickedPdfBinaryTest#test_should_extract_wkhtmltopdf_version_with_nondigit_symbols": [
      "pass",
      ""
     ],
     "WickedPdfHelperTest#test_wicked_pdf_include_tag_should_return_many_wicked_pdf_javascript_src_tags": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
      "pass",
      ""
     ],
@@ -6204,43 +6200,47 @@
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_margins_options": [
+    "WickedPdfTest#test_should_generate_PDF_from_html_document": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_no_images_option": [
+    "WickedPdfTest#test_should_raise_exception_when_no_path_to_wkhtmltopdf": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_cover": [
+    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_path_is_wrong": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_other_options": [
+    "WickedPdfTest#test_should_output_progress_when_creating_pdfs_on_compatible_hosts": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_toc_options": [
+    "WickedPdfTest#test_should_generate_PDF_from_html_document_with_long_lines": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_use_double_dash_options_for_version_with_dashes": [
+    "WickedPdfTest#test_should_raise_exception_when_pdf_generation_fails": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_not_use_double_dash_options_for_version_without_dashes": [
+    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_is_not_executable": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_outline_options": [
+    "WickedPdfTest#test_should_generate_PDF_from_html_existing_HTML_file_without_converting_it_to_string": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_--_options_should_not_be_given_after_object": [
+    "PdfHelperTest#test_should_not_interfere_with_already_prepended_patches": [
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_header_and_footer_options": [
+    "PdfHelperTest#test_should_call_after_action_instead_of_after_filter_when_able": [
+     "pass",
+     ""
+    ],
+    "PdfHelperTest#test_should_prerender_header_and_footer_:template_options": [
      "pass",
      ""
     ]
@@ -6259,7 +6259,7 @@
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "ruby 3.2.11, Bundler version 2.4.19"
    },
    "state": "passed",
@@ -6271,7 +6271,7 @@
    "arch": "arm64",
    "release": "2.7.0",
    "commit": "edcd80e7a96b5fe79476f7984e5ff8f3765f220d",
-   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116",
+   "run_url": "https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257",
    "job": "wicked_pdf 2.7.0 · wkhtmltopdf 0.12.6 · arm64",
    "installed": {
     "program": "wkhtmltopdf",
@@ -6290,71 +6290,19 @@
     "test": "success"
    },
    "tests": {
-    "WickedPdfTest#test_should_raise_exception_when_no_path_to_wkhtmltopdf": [
+    "WickedPdfOptionParserTest#test_should_use_double_dash_options_for_version_with_dashes": [
      "pass",
      ""
     ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_existing_HTML_file_without_converting_it_to_string": [
+    "WickedPdfOptionParserTest#test_should_parse_header_and_footer_options": [
      "pass",
      ""
     ],
-    "WickedPdfTest#test_should_output_progress_when_creating_pdfs_on_compatible_hosts": [
+    "WickedPdfOptionParserTest#test_should_parse_toc_options": [
      "pass",
      ""
     ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_document": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_is_not_executable": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_path_is_wrong": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_raise_exception_when_pdf_generation_fails": [
-     "pass",
-     ""
-    ],
-    "WickedPdfTest#test_should_generate_PDF_from_html_document_with_long_lines": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_call_after_action_instead_of_after_filter_when_able": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_prerender_header_and_footer_:template_options": [
-     "pass",
-     ""
-    ],
-    "PdfHelperTest#test_should_not_interfere_with_already_prepended_patches": [
-     "pass",
-     ""
-    ],
-    "WickedPdfBinaryTest#test_should_extract_new_wkhtmltopdf_version": [
-     "pass",
-     ""
-    ],
-    "WickedPdfBinaryTest#test_should_extract_wkhtmltopdf_version_with_nondigit_symbols": [
-     "pass",
-     ""
-    ],
-    "WickedPdfBinaryTest#test_should_fallback_to_default_version_on_parse_error": [
-     "pass",
-     ""
-    ],
-    "WickedPdfBinaryTest#test_should_extract_old_wkhtmltopdf_version": [
-     "pass",
-     ""
-    ],
-    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_with_bundler": [
-     "pass",
-     ""
-    ],
-    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_without_bundler": [
+    "WickedPdfOptionParserTest#test_--_options_should_not_be_given_after_object": [
      "pass",
      ""
     ],
@@ -6366,31 +6314,7 @@
      "pass",
      ""
     ],
-    "WickedPdfOptionParserTest#test_should_parse_toc_options": [
-     "pass",
-     ""
-    ],
     "WickedPdfOptionParserTest#test_should_parse_margins_options": [
-     "pass",
-     ""
-    ],
-    "WickedPdfOptionParserTest#test_should_parse_header_and_footer_options": [
-     "pass",
-     ""
-    ],
-    "WickedPdfOptionParserTest#test_--_options_should_not_be_given_after_object": [
-     "pass",
-     ""
-    ],
-    "WickedPdfOptionParserTest#test_should_parse_outline_options": [
-     "pass",
-     ""
-    ],
-    "WickedPdfOptionParserTest#test_should_use_double_dash_options_for_version_with_dashes": [
-     "pass",
-     ""
-    ],
-    "WickedPdfOptionParserTest#test_should_parse_no_images_option": [
      "pass",
      ""
     ],
@@ -6398,63 +6322,39 @@
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+    "WickedPdfOptionParserTest#test_should_parse_no_images_option": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_javascript_include_tag_should_inline_the_javascripts_passed_in": [
+    "WickedPdfOptionParserTest#test_should_parse_outline_options": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_relative_urls": [
+    "WkhtmltopdfLocationTest::LocationNonWritableTest#test_should_correctly_locate_wkhtmltopdf_with_bundler_while_HOME_is_set_to_a_non-writable_directory": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server_using_HTTPS": [
+    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_without_bundler": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url_without_protocol": [
+    "WkhtmltopdfLocationTest#test_should_correctly_locate_wkhtmltopdf_with_bundler": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_base64_returns_a_base64_encoded_asset": [
+    "WickedPdfBinaryTest#test_should_fallback_to_default_version_on_parse_error": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path_when_asset_does_not_exist": [
+    "WickedPdfBinaryTest#test_should_extract_wkhtmltopdf_version_with_nondigit_symbols": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server": [
+    "WickedPdfBinaryTest#test_should_extract_old_wkhtmltopdf_version": [
      "pass",
      ""
     ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_WickedPdfHelper::Assets::ASSET_URL_REGEX_should_match_various_URL_data_type_formats": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_no_protocol_set": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_stylesheet_link_tag_should_inline_the_stylesheets_passed_in": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperAssetsTest#test_prepend_protocol_should_properly_set_the_protocol_when_the_asset_is_precompiled": [
-     "pass",
-     ""
-    ],
-    "WickedPdfHelperTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+    "WickedPdfBinaryTest#test_should_extract_new_wkhtmltopdf_version": [
      "pass",
      ""
     ],
@@ -6466,7 +6366,107 @@
      "pass",
      ""
     ],
-    "WkhtmltopdfLocationTest::LocationNonWritableTest#test_should_correctly_locate_wkhtmltopdf_with_bundler_while_HOME_is_set_to_a_non-writable_directory": [
+    "WickedPdfHelperTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+     "pass",
+     ""
+    ],
+    "PdfHelperTest#test_should_prerender_header_and_footer_:template_options": [
+     "pass",
+     ""
+    ],
+    "PdfHelperTest#test_should_not_interfere_with_already_prepended_patches": [
+     "pass",
+     ""
+    ],
+    "PdfHelperTest#test_should_call_after_action_instead_of_after_filter_when_able": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_relative_urls": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_image_tag_should_return_the_same_as_image_tag_when_passed_a_full_path": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_stylesheet_link_tag_should_inline_the_stylesheets_passed_in": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_with_a_protocol_when_assets_are_served_by_an_asset_server_with_no_protocol_set": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server_using_HTTPS": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url_without_protocol": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_WickedPdfHelper::Assets::ASSET_URL_REGEX_should_match_various_URL_data_type_formats": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_path_when_asset_does_not_exist": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_base64_returns_a_base64_encoded_asset": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_prepend_protocol_should_properly_set_the_protocol_when_the_asset_is_precompiled": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_asset_is_url": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_asset_path_should_return_a_url_when_assets_are_served_by_an_asset_server": [
+     "pass",
+     ""
+    ],
+    "WickedPdfHelperAssetsTest#test_wicked_pdf_javascript_include_tag_should_inline_the_javascripts_passed_in": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_is_not_executable": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_output_progress_when_creating_pdfs_on_compatible_hosts": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_generate_PDF_from_html_document": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_generate_PDF_from_html_existing_HTML_file_without_converting_it_to_string": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_raise_exception_when_wkhtmltopdf_path_is_wrong": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_generate_PDF_from_html_document_with_long_lines": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_raise_exception_when_pdf_generation_fails": [
+     "pass",
+     ""
+    ],
+    "WickedPdfTest#test_should_raise_exception_when_no_path_to_wkhtmltopdf": [
      "pass",
      ""
     ]
@@ -6479,13 +6479,13 @@
    },
    "runner_says": 45,
    "runner_status": 0,
-   "seconds": 4,
+   "seconds": 3,
    "calls": 8,
    "conversions": 4,
    "options": [],
    "ran_on": {
     "system": "Ubuntu 24.04.5 LTS aarch64",
-    "image": "GitHub runner image ubuntu24-arm64 20261122.193.1",
+    "image": "GitHub runner image ubuntu24-arm64 20261129.199.1",
     "runtime": "ruby 3.2.11, Bundler version 2.4.19"
    },
    "state": "passed",
