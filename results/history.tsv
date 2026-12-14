@@ -27,3 +27,5 @@ date	arch	marqius-wkhtmltopdf	pdfkiln	libraries	marqius keeps up	pdfkiln keeps u
 2 December 2026	x86-64	0.12.19		15	13		https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/46806997116
 7 December 2026	arm64	0.12.19		15	14		https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257
 7 December 2026	x86-64	0.12.19		15	14		https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/47767479257
+14 December 2026	arm64	0.12.19		15	13		https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/49236575915
+14 December 2026	x86-64	0.12.19		15	13		https://github.com/marqiushq/wkhtmltopdf-library-tests/actions/runs/49236575915
